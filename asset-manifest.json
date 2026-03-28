@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DharithriGitHubHost/static/css/main.b0cfeaba.css",
+    "main.js": "/DharithriGitHubHost/static/js/main.c3b6a31b.js",
+    "index.html": "/DharithriGitHubHost/index.html",
+    "main.b0cfeaba.css.map": "/DharithriGitHubHost/static/css/main.b0cfeaba.css.map",
+    "main.c3b6a31b.js.map": "/DharithriGitHubHost/static/js/main.c3b6a31b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0cfeaba.css",
+    "static/js/main.c3b6a31b.js"
+  ]
+}
