@@ -27,7 +27,7 @@ const Header = () => {
       <div className="container">
         <div className="nav-wrapper">
           <div className="logo" aria-label="DHARITHRI brand">
-            <img src="/logo.svg" alt="DHARITHRI logo" className="logo-image" />
+            <img src="/public/logo.svg" alt="DHARITHRI logo" className="logo-image" />
             <div className="logo-text">
               <h2>DHARITHRI</h2>
               <span>Postnatal Care</span>
